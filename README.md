@@ -78,6 +78,7 @@ A collection of LeetCode questions
 | [0039-combination-sum](https://github.com/overlord039/Leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/overlord039/Leetcode/tree/master/0040-combination-sum-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/overlord039/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0136-single-number](https://github.com/overlord039/Leetcode/tree/master/0136-single-number) |
 | [0238-product-of-array-except-self](https://github.com/overlord039/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/overlord039/Leetcode/tree/master/0268-missing-number) |
 ## Two Pointers
@@ -98,6 +99,7 @@ A collection of LeetCode questions
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/overlord039/Leetcode/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/overlord039/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/overlord039/Leetcode/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/overlord039/Leetcode/tree/master/0338-counting-bits) |
