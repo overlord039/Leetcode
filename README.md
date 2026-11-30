@@ -77,6 +77,7 @@ A collection of LeetCode questions
 | [0033-search-in-rotated-sorted-array](https://github.com/overlord039/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0039-combination-sum](https://github.com/overlord039/Leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/overlord039/Leetcode/tree/master/0040-combination-sum-ii) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/overlord039/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0238-product-of-array-except-self](https://github.com/overlord039/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/overlord039/Leetcode/tree/master/0268-missing-number) |
 ## Two Pointers
@@ -109,6 +110,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/overlord039/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/overlord039/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0338-counting-bits](https://github.com/overlord039/Leetcode/tree/master/0338-counting-bits) |
 ## Binary Search
 |  |
