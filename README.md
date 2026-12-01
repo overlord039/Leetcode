@@ -49,6 +49,7 @@ A collection of LeetCode questions
 | ------- |
 | [0001-two-sum](https://github.com/overlord039/Leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/overlord039/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/overlord039/Leetcode/tree/master/0013-roman-to-integer) |
 | [0242-valid-anagram](https://github.com/overlord039/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/overlord039/Leetcode/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/overlord039/Leetcode/tree/master/0290-word-pattern) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/overlord039/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/overlord039/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0013-roman-to-integer](https://github.com/overlord039/Leetcode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/overlord039/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/overlord039/Leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/overlord039/Leetcode/tree/master/0151-reverse-words-in-a-string) |
@@ -96,6 +98,7 @@ A collection of LeetCode questions
 | ------- |
 | [0002-add-two-numbers](https://github.com/overlord039/Leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/overlord039/Leetcode/tree/master/0007-reverse-integer) |
+| [0013-roman-to-integer](https://github.com/overlord039/Leetcode/tree/master/0013-roman-to-integer) |
 | [0268-missing-number](https://github.com/overlord039/Leetcode/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/overlord039/Leetcode/tree/master/0371-sum-of-two-integers) |
 ## Bit Manipulation
