@@ -51,6 +51,7 @@ A collection of LeetCode questions
 | [0003-longest-substring-without-repeating-characters](https://github.com/overlord039/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0242-valid-anagram](https://github.com/overlord039/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/overlord039/Leetcode/tree/master/0268-missing-number) |
+| [0290-word-pattern](https://github.com/overlord039/Leetcode/tree/master/0290-word-pattern) |
 ## String
 |  |
 | ------- |
@@ -60,6 +61,7 @@ A collection of LeetCode questions
 | [0125-valid-palindrome](https://github.com/overlord039/Leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/overlord039/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/overlord039/Leetcode/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/overlord039/Leetcode/tree/master/0290-word-pattern) |
 ## Sorting
 |  |
 | ------- |
