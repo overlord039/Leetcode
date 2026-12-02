@@ -50,6 +50,7 @@ A collection of LeetCode questions
 | [0001-two-sum](https://github.com/overlord039/Leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/overlord039/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/overlord039/Leetcode/tree/master/0013-roman-to-integer) |
+| [0217-contains-duplicate](https://github.com/overlord039/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/overlord039/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/overlord039/Leetcode/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/overlord039/Leetcode/tree/master/0290-word-pattern) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions
 | ------- |
 | [0015-3sum](https://github.com/overlord039/Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/overlord039/Leetcode/tree/master/0016-3sum-closest) |
+| [0217-contains-duplicate](https://github.com/overlord039/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/overlord039/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/overlord039/Leetcode/tree/master/0268-missing-number) |
 ## Array
@@ -83,6 +85,7 @@ A collection of LeetCode questions
 | [0040-combination-sum-ii](https://github.com/overlord039/Leetcode/tree/master/0040-combination-sum-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/overlord039/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/overlord039/Leetcode/tree/master/0136-single-number) |
+| [0217-contains-duplicate](https://github.com/overlord039/Leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/overlord039/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/overlord039/Leetcode/tree/master/0268-missing-number) |
 ## Two Pointers
